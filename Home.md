@@ -1,1 +1,4 @@
-Welcome to the mysqldba wiki!
+Intention is to provide basic 
+
+Linux
+MySQL
