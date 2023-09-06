@@ -41,3 +41,10 @@ Intention is to provide basic guidance to become a MySQL DBA, MySQL database rel
 
 
 # MySQL
+## Install MySQL
+1. Ubuntu
+   * install using package manager
+   * install using binaries
+2. CentOS/RHEL
+   * install using package manager
+   * install using binaries
