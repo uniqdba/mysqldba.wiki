@@ -2,12 +2,24 @@ Intention is to provide basic guidance to become a MySQL DBA, MySQL database rel
 
 # Linux
 ## Text processing commands
+* vi/vim
 * cat
 * head
 * tail
 * less/more
 * grep
 * sort
-* less
-* 
+* uniq
+* wc
+* tr
+* cut
+* paste
+* join
+* sed
+* awk
+
+
+
+
+
 # MySQL
