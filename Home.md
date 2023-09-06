@@ -1,6 +1,17 @@
 Intention is to provide basic guidance to become a MySQL DBA, MySQL database reliability Engineer. This needs a basic understanding of computers, internet and operating systems.
 
 # Linux
+## User management commands
+* useradd
+* userdel
+* usermod
+* groupadd
+* groupdel
+* groupmod
+* passwd
+* chpasswd
+* sudo
+
 ## File system commands
 * pwd   - present working directory
 * mkdir - create a directory
@@ -36,9 +47,42 @@ Intention is to provide basic guidance to become a MySQL DBA, MySQL database rel
 * sed
 * awk
 
+## Process commands
+* ps
+* kill
 
-
-
+## Other commands
+* general commands
+    * echo
+    * clear
+    * history
+    * alias
+* Package manager
+    * yum
+    * apt
+* network commands
+    * ifconfig
+    * ping
+    * netstat
+    * telnet
+* remote login and remote copy
+    * ssh
+    * scp
+    * rsync
+* system information and monitoring
+    * hostname
+    * free 
+    * top
+    * vmstat
+    * iostat
+    * sar
+* Compression and archive
+    * gzip
+    * gunzip
+    * tar
+* System admin 
+    * systemctl
+    * cron
 
 # MySQL
 ## Install MySQL
