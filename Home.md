@@ -92,3 +92,12 @@ Intention is to provide basic guidance to become a MySQL DBA, MySQL database rel
 2. CentOS/RHEL
    * install using package manager
    * install using binaries
+## SQL
+* create database
+* create table
+* insert rows
+* update rows
+* delete rows
+* select queries
+* drop table
+* drop database
