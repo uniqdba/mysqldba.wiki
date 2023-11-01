@@ -86,12 +86,16 @@ Intention is to provide basic guidance to become a MySQL DBA, MySQL database rel
 
 # MySQL
 ## Install MySQL
-1. Ubuntu
+1. CentOS/RHEL
+   * install using package manager
+`adfasdf
+adfasdf
+adfadf`
+   * install using binaries
+2. Ubuntu
    * install using package manager
    * install using binaries
-2. CentOS/RHEL
-   * install using package manager
-   * install using binaries
+
 ## SQL
 * create database
 * create table
@@ -101,3 +105,11 @@ Intention is to provide basic guidance to become a MySQL DBA, MySQL database rel
 * select queries
 * drop table
 * drop database
+
+## Backup and restore
+* logical backup - backup is in the form of sql statements
+* binary backup - backup is in the form of db files
+* online backup - taken when the db server is online and serving
+* offline backup - taken when the db server is offline
+* full backup - Complete data is backed up
+* incremental backups - only changes are backed up
