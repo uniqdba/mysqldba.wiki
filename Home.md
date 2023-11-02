@@ -88,9 +88,20 @@ Intention is to provide basic guidance to become a MySQL DBA, MySQL database rel
 ## Install MySQL
 1. CentOS/RHEL
    * install using package manager
-`adfasdf
-adfasdf
-adfadf`
+     1. download and install yum repository for mysql8.0
+        ```
+         search in google download mysql yum repository
+         get the dowload url
+         wget www.oracle.com/mysql8.rpm
+     2. install mysql8.0
+        ```
+        sudo yum install mysql-server
+     3. stop/start/status mysql
+        ```
+        sudo systemctl status mysql
+        sudo systemctl stop mysql
+        sudo systemctl start mysql
+
    * install using binaries
 2. Ubuntu
    * install using package manager
@@ -113,3 +124,4 @@ adfadf`
 * offline backup - taken when the db server is offline
 * full backup - Complete data is backed up
 * incremental backups - only changes are backed up
+
